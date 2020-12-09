@@ -1,0 +1,1 @@
+[Link](https://dbdiagram.io/d/5fd0c92a9a6c525a03ba6ba3) to the data model logical diagram
